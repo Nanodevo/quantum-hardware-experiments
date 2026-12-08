@@ -12,9 +12,9 @@ simulator against execution on IBM's `ibm_fez` (156-qubit Heron QPU).
 | 10      | 0         | 35      |
 
 The ~6.3% population in forbidden states (01/10) on real hardware reflects
-gate errors, decoherence, and readout error — absent in ideal simulation.
+gate errors, decoherence, and readout error, which are absent in ideal simulation.
 
 ## Files
-- `bell.py` — Bell state on the local Aer simulator
-- `bell_real.py` — same circuit on real IBM hardware via Qiskit Runtime
-- `bell_hardware_vs_sim.ipynb` — visualization and error analysis
+- `bell.py`: Bell state on the local Aer simulator
+- `bell_real.py`: same circuit on real IBM hardware via Qiskit Runtime
+- `bell_hardware_vs_sim.ipynb`: visualization and error analysis
